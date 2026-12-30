@@ -1,0 +1,451 @@
+
+/* =====================================
+   1. ROOT VARIABLES
+===================================== */
+
+:root {
+    --brand: #6657D9;
+    --brand-dark: #5042BB;
+
+    --text: #222222;
+    --muted: #777777;
+    --white: #ffffff;
+
+    --font: "DM Sans", sans-serif;
+
+    --navbar-height: 76px;
+
+    --radius: 10px;
+
+    --shadow:
+        0 5px 25px rgba(0, 0, 0, 0.08);
+
+    --transition: 0.3s ease;
+}
+
+
+/* =====================================
+   2. GENERAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   3. NAVBAR
+===================================== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--navbar-height);
+
+    background: var(--white);
+
+    z-index: 1000;
+
+    transition: box-shadow var(--transition);
+}
+
+/* Shadow after leaving Home section */
+
+.navbar.scrolled {
+    box-shadow: var(--shadow);
+}
+
+
+/* =====================================
+   4. NAV CONTAINER
+===================================== */
+
+.nav-container {
+    max-width: 1200px;
+    height: 100%;
+
+    margin: auto;
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* =====================================
+   5. LOGO
+===================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-decoration: none;
+
+    color: var(--text);
+
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo svg {
+    width: 38px;
+    height: 38px;
+}
+
+.logo-highlight {
+    color: var(--brand);
+}
+
+
+/* =====================================
+   6. NAVIGATION LINKS
+===================================== */
+
+.nav-links {
+    position: relative;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.nav-link {
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    text-decoration: none;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--brand);
+}
+
+
+/* =====================================
+   7. SLIDING UNDERLINE
+===================================== */
+
+.nav-indicator {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    height: 2px;
+    width: 0;
+
+    background: var(--brand);
+
+    transform: translateX(0);
+
+    transition:
+        transform 0.35s ease,
+        width 0.35s ease;
+
+    pointer-events: none;
+}
+
+
+/* =====================================
+   8. MOBILE MENU BUTTON
+===================================== */
+
+.menu-toggle {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 23px;
+    height: 2px;
+
+    background: var(--text);
+
+    border-radius: 5px;
+
+    transition: var(--transition);
+}
+
+
+/* =====================================
+   9. WEBSITE SECTIONS
+===================================== */
+
+.section {
+    min-height: 100vh;
+
+    scroll-margin-top: var(--navbar-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 25px 60px;
+
+    text-align: center;
+}
+
+.section-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: var(--brand);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.section h1 {
+    font-size: clamp(38px, 6vw, 68px);
+
+    line-height: 1.15;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: #666666;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    max-width: 580px;
+
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   10. SECTION BUTTON
+===================================== */
+
+.section-button {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 13px 24px;
+
+    background: var(--brand);
+
+    color: var(--white);
+
+    border-radius: var(--radius);
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.section-button:hover {
+    background: var(--brand-dark);
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   11. SECTION BACKGROUND COLOURS
+===================================== */
+
+.home {
+    background: #F2F0FF;
+}
+
+.about {
+    background: #EEF7FF;
+}
+
+.services {
+    background: #F0FAF3;
+}
+
+.work {
+    background: #FFF5EE;
+}
+
+.team {
+    background: #FFF0F5;
+}
+
+.contact {
+    background: #F2F3F8;
+}
+
+
+/* =====================================
+   12. TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-container {
+        padding: 0 22px;
+    }
+
+}
+
+
+/* =====================================
+   13. MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 650px) {
+
+    :root {
+        --navbar-height: 68px;
+    }
+
+    .nav-container {
+        padding: 0 20px;
+    }
+
+    /* Show hamburger */
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Dropdown menu */
+
+    .nav-links {
+        position: absolute;
+
+        top: var(--navbar-height);
+        left: 0;
+
+        width: 100%;
+
+        height: auto;
+
+        background: var(--white);
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 10px 20px 15px;
+
+        box-shadow: var(--shadow);
+
+        opacity: 0;
+        visibility: hidden;
+
+        transform: translateY(-10px);
+
+        transition: var(--transition);
+    }
+
+    .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+
+        transform: translateY(0);
+    }
+
+    .nav-link {
+        height: auto;
+
+        padding: 14px 5px;
+
+        font-size: 15px;
+    }
+
+    /* Active link becomes bold on mobile */
+
+    .nav-link.active {
+        font-weight: 700;
+    }
+
+    /* No sliding underline on mobile */
+
+    .nav-indicator {
+        display: none;
+    }
+
+    /* Hamburger animation */
+
+    .menu-toggle.open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .section h1 {
+        font-size: 42px;
+    }
+
+    .section p {
+        font-size: 15px;
+    }
+
+}

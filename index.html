@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScrollSpy Navbar | MetaSkillGroup</title>
+
+    <meta name="description"
+          content="A responsive one-page website with a smooth scrolling navigation bar.">
+
+    <meta name="author" content="MetaSkillGroup">
+
+    <!-- Google Fonts: DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+
+        <nav class="nav-container">
+
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <svg viewBox="0 0 40 40"
+                     xmlns="http://www.w3.org/2000/svg"
+                     aria-hidden="true">
+                    <rect width="40" height="40" rx="12" fill="#6657D9"/>
+                    <path d="M11 28V12L20 22L29 12V28"
+                          fill="none"
+                          stroke="white"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+
+                <span>MS<span class="logo-highlight">.</span></span>
+            </a>
+
+            <!-- Navigation Links -->
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+                <!-- Sliding Underline -->
+                <span class="nav-indicator" id="navIndicator"></span>
+
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Website Sections -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="section home">
+            <div class="section-content">
+                <span class="eyebrow">WELCOME TO OUR WEBSITE</span>
+                <h1>Ideas that move<br>the world forward.</h1>
+                <p>Explore our creative space and discover what we do.</p>
+                <a href="#about" class="section-button">Explore More ↓</a>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="section-content">
+                <span class="eyebrow">WHO WE ARE</span>
+                <h1>About Us</h1>
+                <p>
+                    We believe in creativity, innovation and building
+                    meaningful digital experiences.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Services Section -->
+        <section id="services" class="section services">
+            <div class="section-content">
+                <span class="eyebrow">WHAT WE OFFER</span>
+                <h1>Our Services</h1>
+                <p>
+                    From modern web design to development,
+                    we turn ideas into digital experiences.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Work Section -->
+        <section id="work" class="section work">
+            <div class="section-content">
+                <span class="eyebrow">OUR PROJECTS</span>
+                <h1>Selected Work</h1>
+                <p>
+                    Every project is an opportunity to create
+                    something useful and memorable.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Team Section -->
+        <section id="team" class="section team">
+            <div class="section-content">
+                <span class="eyebrow">THE PEOPLE BEHIND IT</span>
+                <h1>Meet Our Team</h1>
+                <p>
+                    A group of passionate people working together
+                    to make great things happen.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="section-content">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h1>Contact Us</h1>
+                <p>
+                    Have an idea or a question?
+                    We would love to hear from you.
+                </p>
+                <a href="mailto:hello@example.com" class="section-button">
+                    Get in Touch →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
